@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Francajardin</title>
+<meta name="description" content="Francajardin accompagne les débutants au jardin : préparer la terre, choisir ses plantes, les voir pousser. Site illustré et animé en français.">
+<meta name="theme-color" content="#0b3b26">
+<link rel="icon" href="assets/logo/icone.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="nav">
+  <a class="logo" href="index.html" aria-label="Francajardin, accueil"><img src="assets/logo/francajardin.svg" alt="" height="42"></a>
+  <a href="index.html" aria-current=page>Accueil</a><a href="conseils.html">Conseils</a><a href="contact.html">Contact</a>
+</header>
+<main id="contenu">
+<section class="jardin">
+  <div class="soleil"></div>
+  <svg class="fond" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 250C200 120 420 190 640 150S1100 30 1440 130V560H0Z" fill="#c9ea74"/>
+    <path d="M0 330C260 230 480 330 760 270S1200 180 1440 250V560H0Z" fill="#9fd548"/>
+    <path d="M0 430C300 350 560 430 860 370S1260 330 1440 360V560H0Z" fill="#6dbb3d"/>
+  </svg>
+  <canvas aria-hidden="true"></canvas>
+  <div class="texte">
+    <h1>Votre premier jardin, pas à pas</h1>
+    <p>Francajardin accompagne les débutants, du premier pot de basilic au potager. Touchez la terre pour planter.</p>
+    <div><button class="btn" id="planter" type="button">Planter des graines</button><a class="btn sombre" href="conseils.html">Voir les conseils</a></div>
+  </div>
+</section>
+
+<section class="graine">
+  <h2>Une graine sait déjà tout faire</h2>
+  <p>Votre rôle est de l’aider un peu. Voici la vie d’un haricot, de la terre à l’assiette.</p>
+  <div class="pousse">
+    <div class="scene"><svg viewBox="0 0 480 720" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Une graine de haricot germe, grandit, fleurit et donne des gousses">
+<rect width="480" height="720" fill="#d6f08a"/><circle cx="376" cy="118" r="62" fill="#fff6b0"/>
+<path d="M0 420C90 340 190 390 280 350S420 330 480 360V480H0Z" fill="#a5d850"/>
+<path d="M0 470C120 454 300 478 480 462V720H0Z" fill="#6b4326"/><path d="M0 560C140 540 330 580 480 556V720H0Z" fill="#54331c"/>
+<g fill="#8a5c38"><ellipse cx="70" cy="540" rx="16" ry="10"/><ellipse cx="410" cy="520" rx="20" ry="12"/><ellipse cx="350" cy="660" rx="26" ry="15"/><ellipse cx="110" cy="660" rx="13" ry="9"/></g>
+<path data-g="0.04 0.4" d="M240 530C238 580 246 630 236 690" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ead9b0" stroke-width="7" stroke-linecap="round"/><path data-g="0.16 0.45" d="M240 556C210 570 190 600 150 604" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ead9b0" stroke-width="4" stroke-linecap="round"/><path data-g="0.2 0.5" d="M241 570C275 584 290 616 330 612" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ead9b0" stroke-width="4" stroke-linecap="round"/><path data-g="0.3 0.6" d="M242 610C216 626 205 650 176 662" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ead9b0" stroke-width="3" stroke-linecap="round"/><path data-g="0.34 0.64" d="M242 632C266 646 280 668 304 684" pathLength="1" stroke-dasharray="1" fill="none" stroke="#ead9b0" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(240 524) scale(.84) translate(-240 -524)"><path data-g="0.14 0.74" d="M240 524C232 470 250 420 238 350S226 220 246 110" pathLength="1" stroke-dasharray="1" fill="none" stroke="#3c9c40" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(240 425) rotate(-155) scale(0.62)"><g data-g="0.28 0.4"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#a6dc3c"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#7fc02d"/></g></g><g transform="translate(242 425) rotate(-25) scale(0.62)"><g data-g="0.28 0.4"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#a6dc3c"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#7fc02d"/></g></g>
+<g transform="translate(240 355) rotate(-152) scale(1.35)"><g data-g="0.39 0.53"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(238 340) rotate(-28) scale(1.4)"><g data-g="0.42 0.56"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(233 265) rotate(-160) scale(1.25)"><g data-g="0.51 0.64"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(233 250) rotate(-22) scale(1.3)"><g data-g="0.54 0.67"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(238 180) rotate(-150) scale(1.0)"><g data-g="0.64 0.76"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(241 165) rotate(-32) scale(1.05)"><g data-g="0.66 0.78"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g><g transform="translate(246 112) rotate(-80) scale(0.75)"><g data-g="0.73 0.83"><path d="M0 0C18-30 58-34 92 0 58 30 20 26 0 0Z" fill="#5fc04a"/><path d="M0 0H92C58 30 20 26 0 0Z" fill="#2f8f3c"/></g></g>
+<g transform="translate(190 300)"><g data-g="0.68 0.78"><circle cx="-9" r="12" fill="#fff"/><circle cx="9" cy="-3" r="12" fill="#ffd9ea"/><circle cy="7" r="8" fill="#ffa3cd"/></g></g><g transform="translate(292 292)"><g data-g="0.7 0.8"><circle cx="-9" r="12" fill="#fff"/><circle cx="9" cy="-3" r="12" fill="#ffd9ea"/><circle cy="7" r="8" fill="#ffa3cd"/></g></g><g transform="translate(196 212)"><g data-g="0.72 0.82"><circle cx="-9" r="12" fill="#fff"/><circle cx="9" cy="-3" r="12" fill="#ffd9ea"/><circle cy="7" r="8" fill="#ffa3cd"/></g></g><g transform="translate(286 200)"><g data-g="0.74 0.84"><circle cx="-9" r="12" fill="#fff"/><circle cx="9" cy="-3" r="12" fill="#ffd9ea"/><circle cy="7" r="8" fill="#ffa3cd"/></g></g>
+<g transform="translate(196 308) rotate(10)"><g data-g="0.82 0.95"><path d="M0 0C14 24 14 74 0 104-14 74-12 24 0 0Z" fill="#8fd43f"/><path d="M0 0C14 24 14 74 0 104 2 70 2 30 0 0Z" fill="#5fab2c"/></g></g><g transform="translate(288 300) rotate(-10)"><g data-g="0.84 0.97"><path d="M0 0C14 24 14 74 0 104-14 74-12 24 0 0Z" fill="#8fd43f"/><path d="M0 0C14 24 14 74 0 104 2 70 2 30 0 0Z" fill="#5fab2c"/></g></g><g transform="translate(204 220) rotate(8)"><g data-g="0.86 0.98"><path d="M0 0C14 24 14 74 0 104-14 74-12 24 0 0Z" fill="#8fd43f"/><path d="M0 0C14 24 14 74 0 104 2 70 2 30 0 0Z" fill="#5fab2c"/></g></g><g transform="translate(280 208) rotate(-8)"><g data-g="0.88 1"><path d="M0 0C14 24 14 74 0 104-14 74-12 24 0 0Z" fill="#8fd43f"/><path d="M0 0C14 24 14 74 0 104 2 70 2 30 0 0Z" fill="#5fab2c"/></g></g><g transform="translate(214 312) rotate(2)"><g data-g="0.88 1"><path d="M0 0C14 24 14 74 0 104-14 74-12 24 0 0Z" fill="#8fd43f"/><path d="M0 0C14 24 14 74 0 104 2 70 2 30 0 0Z" fill="#5fab2c"/></g></g></g>
+<g transform="translate(240 528) rotate(-18)"><ellipse rx="27" ry="17" fill="#fff3d6"/><path d="M-27 0A27 17 0 0 0 27 0C12 8-12 8-27 0Z" fill="#e2c48f"/><ellipse cy="-5" rx="7" ry="3" fill="#a5713e"/></g>
+</svg></div>
+    <ol class="etapes">
+      <li><b>Le premier jour</b><h3>Semer</h3><p>Posez la graine à 3 cm de profondeur, dans une terre déjà réchauffée. Recouvrez, tassez avec la main, arrosez doucement.</p></li>
+      <li><b>Après une semaine environ</b><h3>Lever</h3><p>La racine descend d’abord, puis deux petites feuilles sortent. Gardez la terre fraîche, sans la détremper.</p></li>
+      <li><b>Les semaines suivantes</b><h3>Grandir</h3><p>La plante réclame de la lumière. Arrosez au pied et couvrez le sol de paille ou de feuilles mortes.</p></li>
+      <li><b>Au bout de deux mois environ</b><h3>Récolter</h3><p>Les fleurs deviennent des gousses. Cueillez-les jeunes et souvent : la plante en refera.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ensemble">
+  <h2>Nous jardinons avec vous, à votre rythme</h2>
+  <div class="planches">
+    <article class="planche"><div class="photo"><img src="assets/img/mains.jpg" alt="Des mains d’adultes et d’enfant plantent une fleur jaune" width="1024" height="732"></div><h3>Choisir et planter</h3><p>Un balcon à l’ombre et un grand terrain au soleil n’accueillent pas les mêmes plantes. Nous vous aidons à trouver celles qui se plairont chez vous.</p></article>
+    <article class="planche"><div class="photo" style="--r:4/5"><img src="assets/img/terre.jpg" alt="Deux mains travaillent une terre rouge autour de jeunes plants" width="1024" height="678" loading="lazy"></div><h3>Préparer la terre</h3><p>Une bonne terre fait la moitié du travail. On apprend à la reconnaître, à l’aérer et à la nourrir.</p></article>
+    <article class="planche"><div class="photo" style="--r:16/9"><img src="assets/img/rangs.jpg" alt="Rangs de salades vertes et rouges" width="1024" height="768" loading="lazy"></div><h3>Entretenir et récolter</h3><p>Arroser, pailler, observer. Quelques minutes par jour suffisent pour un petit jardin, et la première récolte arrive plus vite qu’on ne croit.</p></article>
+  </div>
+</section>
+
+<section class="appel">
+  <img src="assets/img/prairie.jpg" alt="" loading="lazy">
+  <div class="carton"><h2>Une question ? Appelez-nous</h2><p>Dites-nous où vous voulez planter et ce dont vous avez envie. On commence par là.</p><a class="btn sombre" href="contact.html">Nous contacter</a></div>
+</section>
+</main>
+<footer>
+  <a class="logo" href="index.html"><img src="assets/logo/francajardin-clair.svg" alt="Francajardin"></a>
+  <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="conseils.html">Conseils de jardinage</a><a href="contact.html">Contact</a></nav>
+  <div>Par téléphone<p class="tel"><!-- TELEPHONE -->Numéro à venir</p></div>
+  <details><summary>Crédits photos</summary><p>Photos sous licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr">Creative Commons BY 2.0</a>, recadrées : <a href="https://www.flickr.com/photos/barretthall/444874447">plantation</a> par popofatticus, <a href="https://www.flickr.com/photos/agriculturasp/8652666912">mains dans la terre</a> par Secretaria de Agricultura e Abastecimento, <a href="https://www.flickr.com/photos/thelocalpeople/5083001439">rangs de salades</a> par The Local People Photo Archive, <a href="https://www.flickr.com/photos/barbarawalsh/5511367565">fleurs de cosmos</a> par Barbara Walsh.</p></details>
+</footer>
+<script src="assets/jardin.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
