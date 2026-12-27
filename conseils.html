@@ -18,8 +18,8 @@
 </header>
 <main id="contenu">
 <section class="tete">
-  <div class="texte"><h1>Les bases, avec des mots simples</h1><p>Pas besoin de tout savoir. Quatre idées suffisent pour réussir vos premières plantes.</p>
-  <nav class="sommaire" aria-label="Sur cette page"><a href="#arroser">Arroser</a><a href="#plantes">Six plantes faciles</a><a href="#sol">Prendre soin du sol</a><a href="#soucis">En cas de souci</a></nav></div>
+  <div class="texte"><h1>Les bases, avec des mots simples</h1><p>Pas besoin de tout savoir. Quelques idées suffisent pour réussir vos premières plantes.</p>
+  <nav class="sommaire" aria-label="Sur cette page"><a href="#arroser">Arroser</a><a href="#saisons">Mois par mois</a><a href="#plantes">Six plantes faciles</a><a href="#sol">Prendre soin du sol</a><a href="#soucis">En cas de souci</a></nav></div>
   <div class="photo"><img src="assets/img/motte.jpg" alt="Une main tient une motte de jeunes plants au-dessus d’un pot de basilic" width="1024" height="768"></div>
 </section>
 
@@ -44,6 +44,26 @@
 </svg></div>
 </section>
 
+<section class="saisons" id="saisons">
+  <div><h2>À Yaoundé, suivez la pluie</h2><p>Choisissez un mois : les barres montrent combien il pleut, et le conseil change avec la saison.</p></div>
+  <div class="mois" role="group" aria-label="Choisir un mois">
+    <button type="button" data-m="0" aria-label="janvier, 49 mm de pluie" aria-pressed="false"><b style="height:19%"></b><span>jan</span></button>
+    <button type="button" data-m="1" aria-label="février, 63 mm de pluie" aria-pressed="false"><b style="height:25%"></b><span>fév</span></button>
+    <button type="button" data-m="2" aria-label="mars, 133 mm de pluie" aria-pressed="false"><b style="height:53%"></b><span>mar</span></button>
+    <button type="button" data-m="3" aria-label="avril, 179 mm de pluie" aria-pressed="false"><b style="height:71%"></b><span>avr</span></button>
+    <button type="button" data-m="4" aria-label="mai, 183 mm de pluie" aria-pressed="false"><b style="height:72%"></b><span>mai</span></button>
+    <button type="button" data-m="5" aria-label="juin, 161 mm de pluie" aria-pressed="false"><b style="height:64%"></b><span>juin</span></button>
+    <button type="button" data-m="6" aria-label="juillet, 133 mm de pluie" aria-pressed="false"><b style="height:53%"></b><span>juil</span></button>
+    <button type="button" data-m="7" aria-label="août, 136 mm de pluie" aria-pressed="false"><b style="height:54%"></b><span>août</span></button>
+    <button type="button" data-m="8" aria-label="septembre, 192 mm de pluie" aria-pressed="false"><b style="height:76%"></b><span>sep</span></button>
+    <button type="button" data-m="9" aria-label="octobre, 253 mm de pluie" aria-pressed="false"><b style="height:100%"></b><span>oct</span></button>
+    <button type="button" data-m="10" aria-label="novembre, 182 mm de pluie" aria-pressed="false"><b style="height:72%"></b><span>nov</span></button>
+    <button type="button" data-m="11" aria-label="décembre, 63 mm de pluie" aria-pressed="false"><b style="height:25%"></b><span>déc</span></button>
+  </div>
+  <div id="saison" aria-live="polite"><h3>De mars à juin, première saison des pluies</h3><p>C’est le moment de semer.</p></div>
+  <small>Pluie moyenne par mois à Yaoundé, <a href="https://fr.climate-data.org/afrique/cameroun/centre/yaounde-3987/">climate-data.org</a>, 1991-2021. Les dates changent un peu chaque année : pour semer, attendez que les pluies soient bien installées.</small>
+</section>
+
 <section class="sachets" id="plantes">
   <h2>Six plantes difficiles à rater</h2>
   <fieldset class="choix"><legend>Où allez-vous planter ?</legend>
@@ -55,9 +75,9 @@
   <div class="grille">
     <article class="sachet" data-lieu="fenetre balcon jardin" style="--c:#ffa3cd;--t:#0b3b26"><h3>Radis</h3><img src="assets/img/radis.jpg" alt="Radis" loading="lazy"><dl><dt>Semer</dt><dd>À 1 cm de profondeur</dd><dt>Espacer</dt><dd>Tous les 3 à 5 cm</dd><dt>Lever</dt><dd>3 à 6 jours</dd><dt>Récolter</dt><dd>4 à 6 semaines</dd></dl><p>Le plus rapide de tous. Idéal pour un premier essai, et avec des enfants.</p></article>
     <article class="sachet" data-lieu="fenetre balcon jardin" style="--c:#0b3b26;--t:#f7ffe6"><h3>Basilic</h3><img src="assets/img/basilic.jpg" alt="Basilic" loading="lazy"><dl><dt>Semer</dt><dd>À peine recouvert</dd><dt>Espacer</dt><dd>Tous les 20 cm</dd><dt>Lever</dt><dd>5 à 10 jours</dd><dt>Récolter</dt><dd>6 à 8 semaines</dd></dl><p>Coupez les tiges juste au-dessus de deux feuilles : il devient plus touffu.</p></article>
-    <article class="sachet" data-lieu="balcon jardin" style="--c:#ffd23c;--t:#0b3b26"><h3>Tomate</h3><img src="assets/img/tomate.jpg" alt="Tomate" loading="lazy"><dl><dt>Semer</dt><dd>À 1 cm, ou un plant déjà prêt</dd><dt>Espacer</dt><dd>Tous les 50 à 60 cm</dd><dt>Lever</dt><dd>6 à 10 jours</dd><dt>Récolter</dt><dd>4 à 5 mois</dd></dl><p>Pour débuter, achetez un jeune plant et donnez-lui un tuteur solide.</p></article>
-    <article class="sachet" data-lieu="balcon jardin" style="--c:#f7ffe6;--t:#0b3b26"><h3>Haricot</h3><img src="assets/img/haricot.jpg" alt="Haricot" loading="lazy"><dl><dt>Semer</dt><dd>À 3 cm de profondeur</dd><dt>Espacer</dt><dd>Tous les 5 à 10 cm</dd><dt>Lever</dt><dd>6 à 10 jours</dd><dt>Récolter</dt><dd>Environ 2 mois</dd></dl><p>Il aime la chaleur. Attendez que la terre soit bien réchauffée.</p></article>
-    <article class="sachet" data-lieu="fenetre balcon jardin" style="--c:#ff5a2a;--t:#260a00"><h3>Salade</h3><img src="assets/img/salade.jpg" alt="Salade" loading="lazy"><dl><dt>Semer</dt><dd>À peine recouverte</dd><dt>Espacer</dt><dd>Tous les 25 cm</dd><dt>Lever</dt><dd>5 à 10 jours</dd><dt>Récolter</dt><dd>6 à 8 semaines</dd></dl><p>Cueillez les feuilles du tour : le cœur continue de pousser.</p></article>
+    <article class="sachet" data-lieu="balcon jardin" style="--c:#ffd23c;--t:#0b3b26"><h3>Tomate</h3><img src="assets/img/tomate.jpg" alt="Tomate" loading="lazy"><dl><dt>Semer</dt><dd>À 1 cm, ou un plant déjà prêt</dd><dt>Espacer</dt><dd>Tous les 50 à 60 cm</dd><dt>Lever</dt><dd>6 à 10 jours</dd><dt>Récolter</dt><dd>4 à 5 mois</dd></dl><p>Pour débuter, achetez un jeune plant et donnez-lui un tuteur solide. Abritez-la des fortes pluies.</p></article>
+    <article class="sachet" data-lieu="balcon jardin" style="--c:#f7ffe6;--t:#0b3b26"><h3>Haricot</h3><img src="assets/img/haricot.jpg" alt="Haricot" loading="lazy"><dl><dt>Semer</dt><dd>À 3 cm de profondeur</dd><dt>Espacer</dt><dd>Tous les 5 à 10 cm</dd><dt>Lever</dt><dd>6 à 10 jours</dd><dt>Récolter</dt><dd>Environ 2 mois</dd></dl><p>Semez-le au début des pluies. Il pourrit dans une terre gorgée d’eau.</p></article>
+    <article class="sachet" data-lieu="fenetre balcon jardin" style="--c:#ff5a2a;--t:#260a00"><h3>Salade</h3><img src="assets/img/salade.jpg" alt="Salade" loading="lazy"><dl><dt>Semer</dt><dd>À peine recouverte</dd><dt>Espacer</dt><dd>Tous les 25 cm</dd><dt>Lever</dt><dd>5 à 10 jours</dd><dt>Récolter</dt><dd>6 à 8 semaines</dd></dl><p>Cueillez les feuilles du tour, le cœur repousse. Donnez-lui de l’ombre aux heures chaudes.</p></article>
     <article class="sachet" data-lieu="balcon jardin" style="--c:#2a6f86;--t:#ffffff"><h3>Cosmos</h3><img src="assets/img/cosmos.jpg" alt="Cosmos" loading="lazy"><dl><dt>Semer</dt><dd>À 1 cm de profondeur</dd><dt>Espacer</dt><dd>Tous les 30 cm</dd><dt>Lever</dt><dd>7 à 15 jours</dd><dt>Voir</dt><dd>Fleurs en 2 à 3 mois</dd></dl><p>Il attire les abeilles et se contente d’une terre pauvre.</p></article>
   </div>
 </section>
@@ -74,7 +94,7 @@
     <details><summary>Les tiges sont longues, pâles et molles<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C4 26 4 12 8 6 18 6 24 12 20 34Z" fill="#b7e34b"/><path d="M20 34C36 26 36 12 32 6 22 6 16 12 20 34Z" fill="#83c22d"/></svg></summary><p>La plante cherche la lumière. Rapprochez-la de la fenêtre ou installez-la dehors, petit à petit, pour l’habituer au soleil.</p></details>
     <details><summary>Les feuilles pendent à midi<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C4 26 4 12 8 6 18 6 24 12 20 34Z" fill="#b7e34b"/><path d="M20 34C36 26 36 12 32 6 22 6 16 12 20 34Z" fill="#83c22d"/></svg></summary><p>Quand il fait très chaud, c’est normal. Regardez le soir : si la plante s’est redressée, tout va bien. Sinon, arrosez.</p></details>
     <details><summary>Il y a des trous dans les feuilles<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C4 26 4 12 8 6 18 6 24 12 20 34Z" fill="#b7e34b"/><path d="M20 34C36 26 36 12 32 6 22 6 16 12 20 34Z" fill="#83c22d"/></svg></summary><p>Une limace ou une chenille est passée. Cherchez-la le soir avec une lampe, sous les feuilles, et enlevez-la à la main.</p></details>
-    <details><summary>Rien ne sort de terre<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C4 26 4 12 8 6 18 6 24 12 20 34Z" fill="#b7e34b"/><path d="M20 34C36 26 36 12 32 6 22 6 16 12 20 34Z" fill="#83c22d"/></svg></summary><p>Graine trop enfoncée, terre trop froide ou trop sèche. Attendez deux semaines, puis ressemez moins profond, en gardant la terre fraîche.</p></details>
+    <details><summary>Rien ne sort de terre<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34C4 26 4 12 8 6 18 6 24 12 20 34Z" fill="#b7e34b"/><path d="M20 34C36 26 36 12 32 6 22 6 16 12 20 34Z" fill="#83c22d"/></svg></summary><p>Graine trop enfoncée, terre détrempée ou trop sèche. Attendez deux semaines, puis ressemez moins profond, en gardant la terre fraîche.</p></details>
   </div>
 </section>
 
@@ -86,7 +106,7 @@
 <footer>
   <a class="logo" href="index.html"><img src="assets/logo/francajardin-clair.svg" alt="Francajardin"></a>
   <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="conseils.html">Conseils de jardinage</a><a href="contact.html">Contact</a></nav>
-  <div>Par téléphone<p class="tel"><!-- TELEPHONE -->Numéro à venir</p></div>
+  <div>Yaoundé, Cameroun<p class="tel"><!-- TELEPHONE --><a href="tel:+237756756756">+237 756 75 67 56</a></p></div>
   <details><summary>Crédits photos</summary><p>Photos sous licence <a href="https://creativecommons.org/licenses/by/2.0/deed.fr">Creative Commons BY 2.0</a>, recadrées : <a href="https://www.flickr.com/photos/roeshad/5886593532">jeunes plants de basilic</a> par Iburiedpaul, <a href="https://www.flickr.com/photos/bellergy/4046567344">radis en pot</a> par bellergy2, <a href="https://www.flickr.com/photos/naotakem/8065222208">basilic</a> par Naotake Murayama, <a href="https://www.flickr.com/photos/houstonfoodie/6174972795">tomates</a> par Houston Foodie, <a href="https://www.flickr.com/photos/jessicareeder/3788650320">haricots</a> par J.H. Fearless, <a href="https://www.flickr.com/photos/jessicareeder/3495173217">jeunes salades</a> par J.H. Fearless, <a href="https://www.flickr.com/photos/foshie/7798751416">cosmos et bourdon</a> par foshie, <a href="https://www.flickr.com/photos/9680862@N05/14436475979">paillage</a> par Steve and Tracy, <a href="https://www.flickr.com/photos/collinanderson/2704489968">compost</a> par Collin Anderson, <a href="https://www.flickr.com/photos/cs-jay/18399770664">botte de radis</a> par Christian Jensen.</p></details>
 </footer>
 <script src="assets/conseils.js"></script>

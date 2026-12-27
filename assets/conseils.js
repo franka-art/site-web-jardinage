@@ -21,4 +21,20 @@
   document.querySelector('.choix').addEventListener('change', e => {
     for (const s of document.querySelectorAll('.sachet')) s.classList.toggle('non', e.target.value !== 'tout' && !s.dataset.lieu.includes(e.target.value));
   });
+
+  // Conseils selon la saison à Yaoundé
+  const SAISONS = {
+    seche: ['De décembre à février, grande saison sèche', 'Il pleut peu : arrosez le matin tôt ou le soir, et couvrez la terre de paille. C’est le bon moment pour préparer les planches et le compost. Gardez les semis près d’un point d’eau.'],
+    pluie1: ['De mars à juin, première saison des pluies', 'Quand les pluies sont bien installées, semez haricots, salades, radis et cosmos. Plantez aussi vos jeunes tomates, avec un tuteur.'],
+    pause: ['En juillet et août, petite saison sèche', 'Le ciel est souvent gris et les pluies sont moins régulières. Récoltez, désherbez, vérifiez la terre avec le doigt, et préparez les semis de la fin août.'],
+    pluie2: ['De septembre à novembre, grande saison des pluies', 'Semez au début de la période, sur une terre un peu surélevée pour que l’eau s’écoule. Abritez les tomates. Fin novembre, les pluies s’arrêtent : pensez au paillage.'],
+  };
+  const QUAND = ['seche', 'seche', 'pluie1', 'pluie1', 'pluie1', 'pluie1', 'pause', 'pause', 'pluie2', 'pluie2', 'pluie2', 'seche'];
+  const boutons = [...document.querySelectorAll('.mois button')], saison = document.getElementById('saison');
+  function choisis(m) {
+    boutons.forEach((b, i) => { b.setAttribute('aria-pressed', i === m); b.classList.toggle('meme', QUAND[i] === QUAND[m]); });
+    [saison.querySelector('h3').textContent, saison.querySelector('p').textContent] = SAISONS[QUAND[m]];
+  }
+  boutons.forEach((b, i) => b.addEventListener('click', () => choisis(i)));
+  choisis(new Date().getMonth());
 }
